@@ -1,0 +1,49 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 10px solid #e97312;
+  border-radius: 10px;
+  width: 500px;
+  padding: 2rem;
+}
+
+.t-1 {
+  font-size: 3.2rem;
+  color: #e97312;
+}
+
+.t-4 {
+  font-size: 2rem;
+  color: #e97312;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+button {
+  background-color: #e97312;
+  border: none;
+  border-radius: 7px;
+  padding: 0.75rem;
+  width: 5rem;
+}
+
+input {
+  border: solid 1px #ccc;
+  padding: 0.55rem;
+  font-size: 1.3rem;
+  width: 10rem;
+  border-radius: 5px;
+  color: #e97312;
+  font-weight: 800;
+}
